@@ -12,7 +12,7 @@ Achievements written as text, with counters that several tiers can share, hidden
 tools\module.ps1 add -Project <your project> achievements
 ```
 
-Copy `modules/achievements/assets/achievement/camp.achievement` to your project's `assets/achievement/` and edit it.
+Copy `modules/achievements/docs/examples/camp.achievement` to your project's `assets/achievement/` and edit it.
 
 ## Writing achievements
 

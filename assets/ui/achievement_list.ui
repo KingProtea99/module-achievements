@@ -68,6 +68,7 @@ board achievement_list 1920 1080
           text about
             size fill hug
             content {about}
+            visible described
             fontSize 18
             color #FFFFFFB0
           end

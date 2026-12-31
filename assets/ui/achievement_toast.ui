@@ -4,7 +4,7 @@
 @format ui 1
 board achievement_toast 1920 1080
   frame toast
-    pos 710 60
+    pos 710 130
     size 500 hug
     constraints center top
     visible open

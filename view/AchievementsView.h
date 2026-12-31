@@ -13,6 +13,7 @@ inline constexpr u32 kRows = 8;
 MEALKIT_STRUCT(RowVm) {
     MEALKIT_FIELD(std::string, title, {}, "Title");
     MEALKIT_FIELD(std::string, about, {}, "Description");
+    MEALKIT_FIELD(bool, described, false, "Has a description to show");
     MEALKIT_FIELD(std::string, amount, {}, "Progress, \"3 / 10\" (empty when done or the goal is 1)");
     MEALKIT_FIELD(bool, done, false, "Unlocked");
 };
@@ -48,6 +49,7 @@ inline void fill(ListVm& vm, const Record& record, const Files& files, const Str
         const bool secret = d.hidden && !row.done;
         row.title = secret ? "???" : textOf(strings, files.titles[i]);
         row.about = secret || files.abouts[i].empty() ? std::string() : textOf(strings, files.abouts[i]);
+        row.described = !row.about.empty();
         row.amount = secret || row.done || d.goal <= 1 ? std::string() : std::to_string(progress(record, files.book, i)) + " / " + std::to_string(d.goal);
     }
 }

@@ -41,7 +41,7 @@ static bool mentions(const std::vector<std::string>& errors, const char* text) {
 }
 
 static std::string exampleText(const std::string& moduleFolder) {
-    std::ifstream in(moduleFolder + "/assets/achievement/camp.achievement", std::ios::binary);
+    std::ifstream in(moduleFolder + "/docs/examples/camp.achievement", std::ios::binary);
     std::stringstream text;
     text << in.rdbuf();
     return text.str();
