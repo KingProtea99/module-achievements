@@ -1,0 +1,83 @@
+# MealKit UI (hand-written): achievements with their progress (achievements module).
+#   use achievements modules/achievements/ui/achievement_list.ui
+# View model: achievements::ListVm (modules/achievements/view/AchievementsView.h). Text: modules/achievements/strings.
+@format ui 1
+board achievement_list 1920 1080
+  frame window
+    pos 560 160
+    size 800 hug
+    constraints center center
+    visible open
+    layout column
+    gap 16
+    padding 28 32
+    fill #000000D0
+    radius 16
+    frame head
+      size fill hug
+      layout row
+      align center
+      gap 16
+      text title
+        size fill hug
+        key achievements.title
+        fontSize 36
+        color #FFFFFF
+      end
+      text total
+        content {total}
+        fontSize 26
+        color #FFD27A
+      end
+    end
+    frame rows
+      size fill hug
+      layout column
+      gap 8
+      list rows
+      frame row
+        size fill hug
+        layout row
+        align center
+        gap 14
+        padding 10 16
+        fill #FFFFFF14
+        radius 10
+        frame box
+          size 18 18
+          stroke 2 #FFFFFF90
+          radius 4
+          frame mark
+            pos 4 4
+            size 10 10
+            visible done
+            fill #8EE59B
+            radius 2
+          end
+        end
+        frame words
+          size fill hug
+          layout column
+          gap 2
+          text label
+            size fill hug
+            content {title}
+            fontSize 24
+            color #FFFFFF
+          end
+          text about
+            size fill hug
+            content {about}
+            fontSize 18
+            color #FFFFFFB0
+          end
+        end
+        text amount
+          content {amount}
+          fontSize 22
+          color #FFFFFF
+        end
+      end
+    end
+  end
+end

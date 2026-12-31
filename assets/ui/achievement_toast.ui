@@ -1,0 +1,29 @@
+# MealKit UI (hand-written): the message when an achievement unlocks (achievements module).
+#   use unlocked modules/achievements/ui/achievement_toast.ui
+# View model: achievements::ToastVm (modules/achievements/view/AchievementsView.h).
+@format ui 1
+board achievement_toast 1920 1080
+  frame toast
+    pos 710 60
+    size 500 hug
+    constraints center top
+    visible open
+    layout column
+    align center
+    gap 4
+    padding 16 24
+    fill #000000D0
+    stroke 2 #FFD27A
+    radius 14
+    text heading
+      key achievements.unlocked
+      fontSize 18
+      color #FFD27A
+    end
+    text title
+      content {title}
+      fontSize 30
+      color #FFFFFF
+    end
+  end
+end

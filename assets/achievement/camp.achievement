@@ -1,0 +1,23 @@
+# Example achievements: copy to your project's assets/achievement/ and edit.
+@format achievement 1
+
+achievement first_blood
+  title First blood
+  about Beat an enemy.
+  counter beaten
+
+achievement hunter
+  title Hunter
+  about Beat 100 enemies.
+  counter beaten
+  goal 100
+
+achievement deep
+  title Deep in
+  about Reach wave 10.
+  counter wave
+  goal 10
+
+achievement secret_door
+  title The secret door
+  hidden true

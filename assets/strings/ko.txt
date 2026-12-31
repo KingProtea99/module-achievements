@@ -1,0 +1,4 @@
+# Achievements module text (Korean)
+@format strings 1
+achievements.title = 업적
+achievements.unlocked = 업적 달성

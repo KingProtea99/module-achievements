@@ -1,0 +1,15 @@
+# MealKit source module (docs/MODULES.md in the engine). Read by the engine build and tools\module.ps1.
+@format module 1
+name achievements
+version 0.1.0
+engine 0.9.74
+title Achievements
+summary Achievements with counters, tiers and hidden ones, kept between matches
+category match
+features Achievements written as text, no code | Tiers that share one counter | Hidden achievements | Saved between matches | Ready-made list and unlock message
+summary.ko 카운터, 단계, 숨김을 갖추고 매치가 끝나도 남는 업적
+features.ko 코드 없이 글로 쓰는 업적 | 카운터 하나를 나눠 쓰는 단계 | 숨겨진 업적 | 매치가 끝나도 남는 기록 | 바로 쓰는 목록과 달성 알림
+tags gameplay trophy unlock progress ui
+icon save
+requires sim 0.1
+with quest
