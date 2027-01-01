@@ -2,9 +2,9 @@
 
 Achievements written as text, with counters that several tiers can share, hidden ones, and progress that stays after the match.
 
-- Version 0.1.0, engine 0.9.74 or later, requires the `sim` engine module
+- Version 0.1.1, engine 0.9.74 or later, requires the `sim` engine module
 - State: `achievements::Record`
-- Code: `sim/Achievements.h` (rules), `sim/AchievementSave.h` (saving), `sim/AchievementSystem.cpp` (registered system), `view/AchievementsView.h` (screens)
+- Code: `sim/Achievements.h` (rules), `sim/AchievementSave.h` (saving), `sim/AchievementSystem.cpp` (registered system), `view/AchievementsView.h` (screens), `editor/Demo.cpp` (demo in the editor)
 
 ## Adding
 
